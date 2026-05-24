@@ -57,7 +57,7 @@ The differentiator. Everything else in this project is conventional; the eval is
 
 **Metric: recall@k by source act.** For each question, the correct answer is mapped to the act that should contain it (e.g., questions about CGT discounts → ITAA 1997). Recall@k checks whether at least one chunk from the expected act appears in the top-k retrieved results. Coarser than measuring "did it find the right section," but right for a v1 — and it makes failures interpretable when you look at what *did* get retrieved.
 
-The eval set is in `eval/queries.jsonl` if you want to inspect or extend it.
+The eval set is in `eval/eval_questions.json` if you want to inspect or extend it.
 
 ## What the baseline failures actually showed
 
