@@ -1,0 +1,16 @@
+# Core data handling
+numpy>=1.24
+pandas>=2.0,<3.0
+tqdm>=4.65
+
+# Embedding model and dataset streaming
+sentence-transformers>=2.7
+datasets>=2.14
+huggingface_hub>=0.20
+
+# Vector and sparse retrieval
+faiss-cpu>=1.7
+rank-bm25>=0.2.2
+
+# Visualisation (notebook only)
+matplotlib>=3.7

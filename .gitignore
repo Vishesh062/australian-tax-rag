@@ -1,0 +1,26 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+.env
+
+# Large artifacts — rebuild via the notebook
+data/tax_corpus.jsonl
+data/chunks.jsonl
+data/raw/
+data/processed/
+index/faiss.index
+index/embeddings.npy
+index/experiments/baseline.index
+index/experiments/baseline_embeddings.npy
+index/experiments/bm25.pkl
+
+# Colab/scratch
+results/*.json.bak

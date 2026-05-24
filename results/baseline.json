@@ -1,0 +1,288 @@
+{
+  "metrics": {
+    "recall@1": 0.3333333333333333,
+    "recall@3": 0.4666666666666667,
+    "recall@5": 0.6333333333333333,
+    "recall@10": 0.8,
+    "mrr": 0.4431878306878307
+  },
+  "per_question": [
+    {
+      "question": "I work from home three days a week as a software developer. What can I claim back at tax time?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "easy",
+      "topic": "Home office and work-from-home deductions",
+      "first_hit_rank": 10,
+      "top1_citation": "Taxation Laws Amendment Act (No. 2) 2002 (Cth)",
+      "top1_score": 0.7402952909469604
+    },
+    {
+      "question": "I bought shares for ten thousand dollars in 2019 and sold them for thirty thousand last year. How is the profit taxed?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "Capital gains tax and CGT discount",
+      "first_hit_rank": 3,
+      "top1_citation": "Taxation Administration Act 1953 (Cth)",
+      "top1_score": 0.7668200731277466
+    },
+    {
+      "question": "I drove my own car about five thousand kilometres for work meetings this year. How do I claim that?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "easy",
+      "topic": "Work-related car expenses, cents per kilometre method",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.7353564500808716
+    },
+    {
+      "question": "I'm doing a Master's degree that's directly related to my current job. Can I deduct the tuition?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "Self-education expense deduction",
+      "first_hit_rank": 5,
+      "top1_citation": "Tax Laws Amendment (Education Refund) Act 2008 (Cth)",
+      "top1_score": 0.6837762594223022
+    },
+    {
+      "question": "I sold an investment property after holding it for six years. Do I get a discount on the capital gain?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "CGT 50% discount for individuals",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.7840691208839417
+    },
+    {
+      "question": "I run my own business as a sole trader earning around eighty thousand a year. When do I have to start charging the goods and services tax?",
+      "expected_act": "A New Tax System (Goods and Services Tax) Act 1999 (Cth)",
+      "difficulty": "easy",
+      "topic": "GST registration threshold",
+      "first_hit_rank": null,
+      "top1_citation": "Taxation Laws Amendment Act (No. 3) 2002 (Cth)",
+      "top1_score": 0.7347095608711243
+    },
+    {
+      "question": "My employer gave me a company phone that I also use personally. Is there tax I should worry about?",
+      "expected_act": "Fringe Benefits Tax Assessment Act 1986 (Cth)",
+      "difficulty": "medium",
+      "topic": "Fringe benefits for employer-provided phones",
+      "first_hit_rank": 7,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.6829540729522705
+    },
+    {
+      "question": "I want to contribute extra money to my super from my pay after tax. Is that deductible?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "hard",
+      "topic": "Personal superannuation contribution deduction (Division 290)",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.7652269005775452
+    },
+    {
+      "question": "I bought a thirty thousand dollar ute for my landscaping business. Can I write the whole thing off in one year?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "Instant asset write-off, depreciation",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.6911457777023315
+    },
+    {
+      "question": "I'm sixty-seven and want to start taking money out of my superannuation. What are the rules?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "hard",
+      "topic": "Superannuation lump sum and pension tax (Division 301)",
+      "first_hit_rank": null,
+      "top1_citation": "Superannuation Industry (Supervision) Regulations 1994 (Cth)",
+      "top1_score": 0.7881667613983154
+    },
+    {
+      "question": "How much do I get to keep tax-free each year before I have to pay any income tax at all?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "easy",
+      "topic": "Tax-free threshold for residents",
+      "first_hit_rank": null,
+      "top1_citation": "Taxation Administration (Withholding Schedules) Instrument 2024 (Cth)",
+      "top1_score": 0.7641939520835876
+    },
+    {
+      "question": "My partner stays home with the kids and doesn't earn anything. Can I claim something for supporting them?",
+      "expected_act": "Income Tax Assessment Act 1936 (Cth)",
+      "difficulty": "hard",
+      "topic": "Spouse/dependant rebate (s 159J ITAA 1936)",
+      "first_hit_rank": 10,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.6992238759994507
+    },
+    {
+      "question": "I pay private health insurance. Does that change my tax bill?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "Private health insurance rebate and Medicare levy surcharge",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.7500419616699219
+    },
+    {
+      "question": "My company sent me to a conference in Singapore. How much of the trip can I deduct?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "hard",
+      "topic": "Overseas travel deductions, Division 900 substantiation",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.7183274030685425
+    },
+    {
+      "question": "I donated five thousand dollars to a registered charity. How does the deduction work?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "easy",
+      "topic": "Gift deductions to deductible gift recipients (Division 30)",
+      "first_hit_rank": 5,
+      "top1_citation": "Taxation Administration (Community Charity) Guidelines 2025 (Cth)",
+      "top1_score": 0.7492515444755554
+    },
+    {
+      "question": "When does an employer have to pay super for someone they hire?",
+      "expected_act": "Superannuation Guarantee (Administration) Act 1992 (Cth)",
+      "difficulty": "medium",
+      "topic": "Employer superannuation guarantee obligation",
+      "first_hit_rank": null,
+      "top1_citation": "Superannuation Benefits (Supervisory Mechanisms) Act 1990 - Prescribed Requirements Determination No. 1 of 1994 (Cth)",
+      "top1_score": 0.7717251777648926
+    },
+    {
+      "question": "I run a tiny business and made about twelve thousand last quarter. Do I need to lodge a quarterly business activity statement?",
+      "expected_act": "Taxation Administration Act 1953 (Cth)",
+      "difficulty": "medium",
+      "topic": "BAS lodgement, PAYG, GST quarterly reporting",
+      "first_hit_rank": null,
+      "top1_citation": "A New Tax System (Goods and Services Tax) Act 1999 (Cth)",
+      "top1_score": 0.7361287474632263
+    },
+    {
+      "question": "I haven't filed my taxes in three years. What happens?",
+      "expected_act": "Taxation Administration Act 1953 (Cth)",
+      "difficulty": "medium",
+      "topic": "Late lodgement penalties, failure to lodge",
+      "first_hit_rank": 9,
+      "top1_citation": "Tax Laws Amendment (Improvements to Self Assessment) Act (No. 2) 2005 (Cth)",
+      "top1_score": 0.7118604183197021
+    },
+    {
+      "question": "I gave my elderly dad twenty thousand to help with medical bills. Is that taxable for him or me?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "hard",
+      "topic": "Gifts and CGT, no gift tax in Australia",
+      "first_hit_rank": null,
+      "top1_citation": "Lodgment of returns for the year of income ended 30 June 2016 in accordance with the Income Tax Assessment Act 1936, the Income Tax Assessment Act 1997, the Taxation Administration Act 1953, the Superannuation Industry (Supervision) Act 1993 and the Income Tax (Transitional Provisions) Act 1997 (Cth)",
+      "top1_score": 0.6774274110794067
+    },
+    {
+      "question": "My consultancy work has me earning royalties from a software product I made. How are those taxed?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "Royalty income, assessable income provisions",
+      "first_hit_rank": 5,
+      "top1_citation": "International Tax Agreements Amendment Act (No. 2) 2008 (Cth)",
+      "top1_score": 0.7298567295074463
+    },
+    {
+      "question": "I'm an Australian citizen but living in Singapore for work. Do I still pay tax in Australia on my salary?",
+      "expected_act": "Income Tax Assessment Act 1936 (Cth)",
+      "difficulty": "hard",
+      "topic": "Tax residency rules, foreign income (ITAA 1936 s 6, Part IVA)",
+      "first_hit_rank": 4,
+      "top1_citation": "Tax Bonus for Working Australians Repeal Act 2014 (Cth)",
+      "top1_score": 0.7516058683395386
+    },
+    {
+      "question": "My laptop died and I bought a new one for work. Can I claim the whole cost this year?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "easy",
+      "topic": "Decline in value (depreciation) for low-cost assets",
+      "first_hit_rank": 5,
+      "top1_citation": "A New Tax System (Goods and Services Tax) Act 1999 (Cth)",
+      "top1_score": 0.6572597026824951
+    },
+    {
+      "question": "I run my business through a family trust. How does that change my tax compared to being a sole trader?",
+      "expected_act": "Income Tax Assessment Act 1936 (Cth)",
+      "difficulty": "hard",
+      "topic": "Trust taxation, Division 6 ITAA 1936",
+      "first_hit_rank": 2,
+      "top1_citation": "Income Tax (Transitional Provisions) Act 1997 (Cth)",
+      "top1_score": 0.7773426175117493
+    },
+    {
+      "question": "I sell handmade jewellery on Etsy as a hobby and made about three thousand dollars. Do I declare it?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "hard",
+      "topic": "Hobby vs business income, ordinary income",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.6387492418289185
+    },
+    {
+      "question": "My boss is making me move interstate for work and I'm paying for the move myself. Can I claim relocation costs?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "Relocation expenses, non-deductible private expenses",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.6977483034133911
+    },
+    {
+      "question": "I run a small accounting practice. Can I claim my professional indemnity insurance premium?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "easy",
+      "topic": "Insurance premiums, general deductions s 8-1",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.7115600109100342
+    },
+    {
+      "question": "Are gambling winnings taxed if I won a hundred thousand from the lottery?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "Gambling winnings not assessable income",
+      "first_hit_rank": 8,
+      "top1_citation": "Income Tax Assessment Act 1936 (Cth)",
+      "top1_score": 0.71418297290802
+    },
+    {
+      "question": "I had to refund a customer twenty thousand dollars this year due to a faulty product. Is that deductible?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "medium",
+      "topic": "Refunds and trading losses, s 8-1 general deductions",
+      "first_hit_rank": 3,
+      "top1_citation": "Income Tax Assessment Act 1936 (Cth)",
+      "top1_score": 0.6872491836547852
+    },
+    {
+      "question": "My partner and I bought a house together but we're not married. Does that matter for tax?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "hard",
+      "topic": "Spouse definition including de facto, joint property",
+      "first_hit_rank": 2,
+      "top1_citation": "Tax and Superannuation Laws Amendment (2013 Measures No. 2) Act 2013 (Cth)",
+      "top1_score": 0.7186346054077148
+    },
+    {
+      "question": "I sold my parents' old house after they passed away. How is that taxed?",
+      "expected_act": "Income Tax Assessment Act 1997 (Cth)",
+      "difficulty": "hard",
+      "topic": "Deceased estate CGT, main residence exemption inheritance",
+      "first_hit_rank": 1,
+      "top1_citation": "Income Tax Assessment Act 1997 (Cth)",
+      "top1_score": 0.7315609455108643
+    }
+  ],
+  "config": {
+    "method": "dense_baseline",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "chunk_size_words": 600,
+    "chunk_overlap_words": 50,
+    "n_chunks": 38622
+  }
+}
